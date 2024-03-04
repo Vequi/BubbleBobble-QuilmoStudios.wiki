@@ -4,14 +4,22 @@
 
 
 ***
-**Group Members:**
+**## Group Members:**
 
 Marc Amo Mateu - [Link to GitHub](https://github.com/mxarc)
 
 Óscar Vega Quilcat - [Link to GitHub](https://github.com/Vequi)
 
 ***
+## Game Description
 
 
+***
+## Index
+1. [**General Analysis**]
+2. [**UI**]
+3. [**Design**]
+4. [**Art**]
+5. [**Audio & SFX**]
 
 
