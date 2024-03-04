@@ -6,9 +6,9 @@
 ***
 **Group Members:**
 
-Marc Amo Mateu - [Link to GitHub] (https://github.com/mxarc)
+Marc Amo Mateu - [Link to GitHub](https://github.com/mxarc)
 
-Óscar Vega Quilcat - [Link to GitHub] (https://github.com/Vequi)
+Óscar Vega Quilcat - [Link to GitHub](https://github.com/Vequi)
 
 ***
 
