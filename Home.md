@@ -4,7 +4,7 @@
 
 
 ***
-## Group Members:
+## Group Members
 
 **Marc Amo Mateu** - [Link to GitHub](https://github.com/mxarc)
 
