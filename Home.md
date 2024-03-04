@@ -17,7 +17,7 @@ Bubble Bobble is an arcade platform game series originally developed and publish
 
 ***
 ## Index
-1. [**General Analysis**]
+1. [**General Analysis**](https://github.com/Vequi/Bubble-Bobble/wiki/General-Analysis)
 2. [**UI**]
 3. [**Design**]
 4. [**Art**]
