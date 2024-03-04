@@ -13,7 +13,7 @@
 ***
 ## Game Description
 
-Bubble Bobble is an arcade platform game from Fukio Mitsuji originally developed and published by Taito was released in 1986. In most entries in the series, players control two dragons named Bub and Bob.
+Bubble Bobble is an arcade platform game from Fukio Mitsuji, originally developed and published by Taito was released in 1986. In most entries in the series, players control two dragons named Bub and Bob.
 
 
 
