@@ -5,24 +5,24 @@ _Bubble Bobble logo_
 
 ***
 ## Game Description
-***
+
 Bubble Bobble is an arcade platform game from Fukio Mitsuji, originally developed and published by Taito in 1986. The players  will control two dragons, the green one named Bub and the blue one named Bob who need to pass 100 levels to save their girlfriends. In each level, Bub and Bob must defeat each enemy with bubbles that they shoot from their mouths.
 
 ![bb070ff1ae816d3d552815add8f1d1f9](https://github.com/Vequi/Bubble-Bobble/assets/120988212/2875ef48-3cc5-4fba-8c29-51419a72c16d)
-
-## Group Members
 ***
+## Group Members
+
 **Marc Amo Mateu** - [Link to GitHub](https://github.com/mxarc)
 
 **Óscar Vega Quilcat** - [Link to GitHub](https://github.com/Vequi)
 
-
-## Index
 ***
+## Index
+
 1. [**General Analysis**](https://github.com/Vequi/Bubble-Bobble/wiki/1.-General-Analysis)
 2. [**UI**](https://github.com/Vequi/Bubble-Bobble/wiki/2.-UI)
 3. [**Design**]
 4. [**Art**]
 5. [**Audio & SFX**]
-
+***
 
