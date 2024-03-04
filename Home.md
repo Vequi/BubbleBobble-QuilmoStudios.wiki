@@ -13,7 +13,7 @@
 ***
 ## Game Description
 
-Bubble Bobble is an arcade [platform game](https://en.wikipedia.org/wiki/Platform_game) series originally developed and published by [Taito](https://en.wikipedia.org/wiki/Taito) was released in 1986. In most entries in the series, players control two dragons named Bub and Bob.
+Bubble Bobble is an arcade platform game series originally developed and published by Taito was released in 1986. In most entries in the series, players control two dragons named Bub and Bob.
 
 ***
 ## Index
