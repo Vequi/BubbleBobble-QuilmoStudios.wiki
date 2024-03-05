@@ -21,7 +21,7 @@ Bubble Bobble is an arcade platform game from Fukio Mitsuji, originally develope
 ## Index
 
 1. [**General Analysis**](https://github.com/Vequi/Bubble-Bobble/wiki/1.-General-Analysis)
-2. [**User Interface**](https://github.com/Vequi/Bubble-Bobble/wiki/2.-User Interface)
+2. [**User Interface**](https://github.com/Vequi/Bubble-Bobble/wiki/2.-User-Interface)
 3. [**Design**](https://github.com/Vequi/Bubble-Bobble/wiki/3.-Design)
 4. [**Art**](https://github.com/Vequi/Bubble-Bobble/wiki/4.-Art)
 5. [**Audio & SFX**](https://github.com/Vequi/Bubble-Bobble/wiki/5.-Audio-&-SFX)
