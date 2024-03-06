@@ -6,7 +6,7 @@ _Bubble Bobble logo_
 
 ***
 
-## Group Members
+## Quilmo Studios - Group Members
 
 **Marc Amo Mateu** - [Link to GitHub](https://github.com/mxarc)
 
