@@ -12,8 +12,7 @@ _Bubble Bobble logo_
 
 **Óscar Vega Quilcat** - [Link to GitHub](https://github.com/Vequi)
 ***
-<img src="https://github.com/Vequi/BubbleBobble/assets/120988212/7e2ff2f2-4b94-4d9c-b073-8a7d132fee5d" width="450" height="450" />
-
+<img src="https://github.com/Vequi/BubbleBobble/assets/120988212/799591cd-e11a-4885-aef8-e2441ae67754" width="450" height="450" />
 
 _Quilmo Studios logo_
 
