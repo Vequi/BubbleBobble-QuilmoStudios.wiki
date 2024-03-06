@@ -5,7 +5,7 @@
 _Bubble Bobble logo_
 
 ***
-<img src="https://github.com/Vequi/BubbleBobble/assets/120988212/2f43c543-808d-487f-9311-5961eef09d9b" width="400" height="400" />
+<img src="https://github.com/Vequi/BubbleBobble/assets/120988212/54c0a5f4-dc41-43c7-8a78-054e0a5e625b" width="400" height="400" />
 
 _Quilmo Studios logo_
 ***
