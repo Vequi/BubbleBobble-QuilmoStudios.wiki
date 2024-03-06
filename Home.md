@@ -14,7 +14,6 @@ _Bubble Bobble logo_
 ***
 <img src="https://github.com/Vequi/BubbleBobble/assets/120988212/015d3d76-1483-497b-8f1f-710c8d098747" width="450" height="450" />
 
-
 _Quilmo Studios logo_
 
 ***
