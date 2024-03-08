@@ -1,6 +1,6 @@
 # [Home](https://github.com/Vequi/BubbleBobble/wiki)
 # [1. General Analysis](https://github.com/Vequi/BubbleBobble/wiki/1.-General-Analysis)
-## [Genre, similar games & market positioning](https://github.com/Vequi/BubbleBobble/wiki/1.-General-Analysis#genre-similar-games--market-positioning)
+### [Genre, similar games & market positioning](https://github.com/Vequi/BubbleBobble/wiki/1.-General-Analysis#genre-similar-games--market-positioning)
 ## [Technical Profile](https://github.com/Vequi/BubbleBobble/wiki/1.-General-Analysis#technical-profile)
 ## [History of the game](https://github.com/Vequi/BubbleBobble/wiki/1.-General-Analysis#history-of-the-game)
 # [2. User Interface](https://github.com/Vequi/BubbleBobble/wiki/2.-User-Interface)
