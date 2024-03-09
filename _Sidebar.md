@@ -19,6 +19,8 @@
 ### [Credits](https://github.com/Vequi/BubbleBobble/wiki/2.-User-Interface#credits)
 ***
 # [**3. Design**](https://github.com/Vequi/BubbleBobble/wiki/3.-Design)
+***
+# [**4. Art**](https://github.com/Vequi/BubbleBobble/wiki/4.-Art)
 ### [Mood Analysis](https://github.com/Vequi/BubbleBobble/wiki/4.-Art#mood-analysis)
 ### [Sprites](https://github.com/Vequi/BubbleBobble/wiki/4.-Art#sprites)
 ### [Level Art](https://github.com/Vequi/BubbleBobble/wiki/4.-Art#level-art)
@@ -28,5 +30,5 @@
 * #### [Level 46](https://github.com/Vequi/BubbleBobble/wiki/4.-Art#level-46)
 * #### [Level 100](https://github.com/Vequi/BubbleBobble/wiki/4.-Art#level-100)
 ***
-# [**4. Art**](https://github.com/Vequi/BubbleBobble/wiki/4.-Art)
 # [**5. Audio & SFX**](https://github.com/Vequi/BubbleBobble/wiki/5.-Audio-&-SFX)
+***
