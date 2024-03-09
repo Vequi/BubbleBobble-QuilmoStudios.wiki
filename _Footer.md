@@ -1,0 +1,3 @@
+We are not the owners of the information nor the content of this wiki. All the Bubble Bobble assets found in this wiki are property of Taito Corporation®. Thus, the information contained in our wiki can be used for non-monetized initiatives. 
+
+Wiki Sections: [HOME](https://github.com/Vequi/BubbleBobble/wiki) - [GENERAL ANALYSIS](https://github.com/Vequi/BubbleBobble/wiki/1.-General-Analysis) - [USER INTERFACE](https://github.com/Vequi/BubbleBobble/wiki/2.-User-Interface) - [DESIGN](https://github.com/Vequi/BubbleBobble/wiki/3.-Design) - [ART](https://github.com/Vequi/BubbleBobble/wiki/4.-Art) - [AUDIO & SFX](https://github.com/Vequi/BubbleBobble/wiki/5.-Audio-&-SFX)
