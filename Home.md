@@ -1,15 +1,21 @@
+# Quilmo Studios Project I Tribute
 
+<img src="https://github.com/Vequi/BubbleBobble/assets/120988212/015d3d76-1483-497b-8f1f-710c8d098747" width="450" height="450" />
 
+_Quilmo Studios logo_
+***
 
 ## Quilmo Studios - Group Members
 
 **Marc Amo Mateu** - [Link to GitHub](https://github.com/mxarc)
 
 **Óscar Vega Quilcat** - [Link to GitHub](https://github.com/Vequi)
-***
-<img src="https://github.com/Vequi/BubbleBobble/assets/120988212/015d3d76-1483-497b-8f1f-710c8d098747" width="450" height="450" />
 
-_Quilmo Studios logo_
+## Team Photo
+
+<img src="https://github.com/Vequi/BubbleBobble/assets/120988212/587390f6-170d-4284-a2b8-9b8c7921d32e" width ="500" height="350"
+
+***
 
 ***
 # Welcome to our Bubble Bobble wiki!
