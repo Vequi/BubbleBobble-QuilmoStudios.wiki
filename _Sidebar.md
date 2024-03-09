@@ -3,7 +3,9 @@
 ### [Genre, similar games & market positioning](https://github.com/Vequi/BubbleBobble/wiki/1.-General-Analysis#genre-similar-games--market-positioning)
 ### [Technical Profile](https://github.com/Vequi/BubbleBobble/wiki/1.-General-Analysis#technical-profile)
 ### [History of the game](https://github.com/Vequi/BubbleBobble/wiki/1.-General-Analysis#history-of-the-game)
+
 ***
+
 # [**2. User Interface**](https://github.com/Vequi/BubbleBobble/wiki/2.-User-Interface)
 ### [Title Screen](https://github.com/Vequi/BubbleBobble/wiki/2.-User-Interface#title-screen)
 ### [Insert Coin](https://github.com/Vequi/BubbleBobble/wiki/2.-User-Interface#insert-coin)
@@ -17,7 +19,9 @@
 ### [Game Over](https://github.com/Vequi/BubbleBobble/wiki/2.-User-Interface#game-over)
 ### [High Score](https://github.com/Vequi/BubbleBobble/wiki/2.-User-Interface#high-score)
 ### [Credits](https://github.com/Vequi/BubbleBobble/wiki/2.-User-Interface#credits)
+
 ***
+
 # [**3. Design**](https://github.com/Vequi/BubbleBobble/wiki/3.-Design)
 ### [Narrative Structure](https://github.com/Vequi/BubbleBobble/wiki/3.-Design#narrative-structure)
 * #### [Background Storyline](https://github.com/Vequi/BubbleBobble/wiki/3.-Design#background-storyline)
@@ -27,6 +31,8 @@
 * #### [Level 34](https://github.com/Vequi/BubbleBobble/wiki/3.-Design#level-34)  
 * #### [Level 46](https://github.com/Vequi/BubbleBobble/wiki/3.-Design#level-46)  
 * #### [Level 100](https://github.com/Vequi/BubbleBobble/wiki/3.-Design#level-100)  
+### [Gameplay](https://github.com/Vequi/BubbleBobble/wiki/3.-Design#gameplay)
+### [Controls](https://github.com/Vequi/BubbleBobble/wiki/3.-Design#controls)
 
 ***
 
@@ -39,9 +45,9 @@
 * #### [Level 34](https://github.com/Vequi/BubbleBobble/wiki/4.-Art#level-34)
 * #### [Level 46](https://github.com/Vequi/BubbleBobble/wiki/4.-Art#level-46)
 * #### [Level 100](https://github.com/Vequi/BubbleBobble/wiki/4.-Art#level-100)
-### [Gameplay](https://github.com/Vequi/BubbleBobble/wiki/3.-Design#gameplay)
-### [Controls](https://github.com/Vequi/BubbleBobble/wiki/3.-Design#controls)
+
 ***
+
 # [**5. Audio & SFX**](https://github.com/Vequi/BubbleBobble/wiki/5.-Audio-&-SFX)
 ### [Game Music](https://github.com/Vequi/BubbleBobble/wiki/5.-Audio-&-SFX#game-music)
 ### [Game Sound Effects](https://github.com/Vequi/BubbleBobble/wiki/5.-Audio-&-SFX#game-sound-effects)
