@@ -38,4 +38,3 @@
 * #### [Enemy Sounds](https://github.com/Vequi/BubbleBobble/wiki/5.-Audio-&-SFX#enemy-sounds)
 * #### [Item Sounds](https://github.com/Vequi/BubbleBobble/wiki/5.-Audio-&-SFX#item-sounds)
 * #### [Ending Sounds](https://github.com/Vequi/BubbleBobble/wiki/5.-Audio-&-SFX#ending-sounds)
-***
