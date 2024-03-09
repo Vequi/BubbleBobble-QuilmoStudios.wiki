@@ -31,4 +31,11 @@
 * #### [Level 100](https://github.com/Vequi/BubbleBobble/wiki/4.-Art#level-100)
 ***
 # [**5. Audio & SFX**](https://github.com/Vequi/BubbleBobble/wiki/5.-Audio-&-SFX)
+### [Game Music](https://github.com/Vequi/BubbleBobble/wiki/5.-Audio-&-SFX#game-music)
+### [Game Sound Effects](https://github.com/Vequi/BubbleBobble/wiki/5.-Audio-&-SFX#game-sound-effects)
+* #### [Intro Sounds](https://github.com/Vequi/BubbleBobble/wiki/5.-Audio-&-SFX#intro-sounds)
+* #### [Bub/Bob Sounds](https://github.com/Vequi/BubbleBobble/wiki/5.-Audio-&-SFX#bubbob-sounds)
+* #### [Enemy Sounds](https://github.com/Vequi/BubbleBobble/wiki/5.-Audio-&-SFX#enemy-sounds)
+* #### [Item Sounds](https://github.com/Vequi/BubbleBobble/wiki/5.-Audio-&-SFX#item-sounds)
+* #### [Ending Sounds](https://github.com/Vequi/BubbleBobble/wiki/5.-Audio-&-SFX#ending-sounds)
 ***
