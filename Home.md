@@ -1,10 +1,5 @@
-# Welcome to our Bubble Bobble wiki!
 
-![image](https://github.com/Vequi/Bubble-Bobble/assets/120988212/47a7b7c6-c5e5-4238-8f58-fd7784a564eb)
 
-_Bubble Bobble logo_
-
-***
 
 ## Quilmo Studios - Group Members
 
@@ -16,6 +11,12 @@ _Bubble Bobble logo_
 
 _Quilmo Studios logo_
 
+***
+# Welcome to our Bubble Bobble wiki!
+
+![image](https://github.com/Vequi/Bubble-Bobble/assets/120988212/47a7b7c6-c5e5-4238-8f58-fd7784a564eb)
+
+_Bubble Bobble logo_
 ***
 ## Game Description
 
