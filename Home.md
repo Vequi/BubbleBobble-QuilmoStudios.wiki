@@ -5,13 +5,11 @@
 _Quilmo Studios logo_
 ***
 
-## Quilmo Studios - Group Members
+## Quilmo Studios - Group Members & Photo
 
 **Marc Amo Mateu** - [Link to GitHub](https://github.com/mxarc)
 
 **Óscar Vega Quilcat** - [Link to GitHub](https://github.com/Vequi)
-
-## Team Photo
 
 <img src="https://github.com/Vequi/BubbleBobble/assets/120988212/587390f6-170d-4284-a2b8-9b8c7921d32e" width ="470" height="350" />
 
