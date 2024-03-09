@@ -13,7 +13,7 @@ _Quilmo Studios logo_
 
 ## Team Photo
 
-<img src="https://github.com/Vequi/BubbleBobble/assets/120988212/587390f6-170d-4284-a2b8-9b8c7921d32e" width ="500" height="350" />
+<img src="https://github.com/Vequi/BubbleBobble/assets/120988212/587390f6-170d-4284-a2b8-9b8c7921d32e" width ="450" height="350" />
 
 ***
 
