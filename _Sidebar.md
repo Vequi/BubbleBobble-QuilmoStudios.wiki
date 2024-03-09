@@ -19,7 +19,17 @@
 ### [Credits](https://github.com/Vequi/BubbleBobble/wiki/2.-User-Interface#credits)
 ***
 # [**3. Design**](https://github.com/Vequi/BubbleBobble/wiki/3.-Design)
+### [Narrative Structure](https://github.com/Vequi/BubbleBobble/wiki/3.-Design#narrative-structure)
+* #### [Background Storyline](https://github.com/Vequi/BubbleBobble/wiki/3.-Design#background-storyline)
+### [Analysis of Levels](https://github.com/Vequi/BubbleBobble/wiki/3.-Design#analysis-of-levels)
+* #### [Level 1](https://github.com/Vequi/BubbleBobble/wiki/3.-Design#level-1)
+* #### [Level 6](https://github.com/Vequi/BubbleBobble/wiki/3.-Design#level-6)  
+* #### [Level 34](https://github.com/Vequi/BubbleBobble/wiki/3.-Design#level-34)  
+* #### [Level 46](https://github.com/Vequi/BubbleBobble/wiki/3.-Design#level-46)  
+* #### [Level 100](https://github.com/Vequi/BubbleBobble/wiki/3.-Design#level-100)  
+
 ***
+
 # [**4. Art**](https://github.com/Vequi/BubbleBobble/wiki/4.-Art)
 ### [Mood Analysis](https://github.com/Vequi/BubbleBobble/wiki/4.-Art#mood-analysis)
 ### [Sprites](https://github.com/Vequi/BubbleBobble/wiki/4.-Art#sprites)
