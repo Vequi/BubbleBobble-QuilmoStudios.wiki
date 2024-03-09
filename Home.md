@@ -1,6 +1,6 @@
 # Quilmo Studios Project I Tribute
 
-<img src="https://github.com/Vequi/BubbleBobble/assets/120988212/015d3d76-1483-497b-8f1f-710c8d098747" width="450" height="450" />
+<img src="https://github.com/Vequi/BubbleBobble/assets/120988212/015d3d76-1483-497b-8f1f-710c8d098747" width="400" height="400" />
 
 _Quilmo Studios logo_
 ***
