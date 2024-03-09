@@ -39,6 +39,8 @@
 * #### [Level 34](https://github.com/Vequi/BubbleBobble/wiki/4.-Art#level-34)
 * #### [Level 46](https://github.com/Vequi/BubbleBobble/wiki/4.-Art#level-46)
 * #### [Level 100](https://github.com/Vequi/BubbleBobble/wiki/4.-Art#level-100)
+### [Gameplay](https://github.com/Vequi/BubbleBobble/wiki/3.-Design#gameplay)
+### [Controls](https://github.com/Vequi/BubbleBobble/wiki/3.-Design#controls)
 ***
 # [**5. Audio & SFX**](https://github.com/Vequi/BubbleBobble/wiki/5.-Audio-&-SFX)
 ### [Game Music](https://github.com/Vequi/BubbleBobble/wiki/5.-Audio-&-SFX#game-music)
