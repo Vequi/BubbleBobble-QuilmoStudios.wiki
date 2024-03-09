@@ -20,6 +20,6 @@
 ### [Mood Analysis](https://github.com/Vequi/BubbleBobble/wiki/4.-Art#mood-analysis)
 ### [Sprites](https://github.com/Vequi/BubbleBobble/wiki/4.-Art#sprites)
 ### [Level Art](https://github.com/Vequi/BubbleBobble/wiki/4.-Art#level-art)
-#### [Level 1](https://github.com/Vequi/BubbleBobble/wiki/4.-Art#level-1)
+* #### [Level 1](https://github.com/Vequi/BubbleBobble/wiki/4.-Art#level-1)
 # [**4. Art**](https://github.com/Vequi/BubbleBobble/wiki/4.-Art)
 # [**5. Audio & SFX**](https://github.com/Vequi/BubbleBobble/wiki/5.-Audio-&-SFX)
