@@ -19,6 +19,7 @@
 ### [Game Over](https://github.com/Vequi/BubbleBobble/wiki/2.-User-Interface#game-over)
 ### [High Score](https://github.com/Vequi/BubbleBobble/wiki/2.-User-Interface#high-score)
 ### [Credits](https://github.com/Vequi/BubbleBobble/wiki/2.-User-Interface#credits)
+### [UI Sprite](https://github.com/Vequi/BubbleBobble/wiki/2.-User-Interface#ui-sprites)
 
 ***
 
