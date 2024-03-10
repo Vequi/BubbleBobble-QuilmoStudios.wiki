@@ -32,6 +32,18 @@
 * #### [Level 46](https://github.com/Vequi/BubbleBobble/wiki/3.-Design#level-46)  
 * #### [Level 100](https://github.com/Vequi/BubbleBobble/wiki/3.-Design#level-100)  
 ### [Gameplay](https://github.com/Vequi/BubbleBobble/wiki/3.-Design#gameplay)
+* #### [Characters](https://github.com/Vequi/BubbleBobble/wiki/3.-Design#characters)
+  * #### [Playable Characters](https://github.com/Vequi/BubbleBobble/wiki/3.-Design#playable-characters)
+  * #### [Non-Playable Characters](https://github.com/Vequi/BubbleBobble/wiki/3.-Design#playable-characters)
+  * #### [Enemies](https://github.com/Vequi/BubbleBobble/wiki/3.-Design#enemies)
+  * #### [BOSS](https://github.com/Vequi/BubbleBobble/wiki/3.-Design#boss)
+* #### [Items](https://github.com/Vequi/BubbleBobble/wiki/3.-Design#items)
+  * #### [Power-Ups](https://github.com/Vequi/BubbleBobble/wiki/3.-Design#power-ups)
+  * #### [Fruits](https://github.com/Vequi/BubbleBobble/wiki/3.-Design#fruits)
+  * #### [Food](https://github.com/Vequi/BubbleBobble/wiki/3.-Design#food)
+* #### [Bubbles](https://github.com/Vequi/BubbleBobble/wiki/3.-Design#bubbles)
+  * #### [Standard Bubbles](https://github.com/Vequi/BubbleBobble/wiki/3.-Design#standard-bubbles)
+  * #### [Special Bubbles](https://github.com/Vequi/BubbleBobble/wiki/3.-Design#special-bubbles)
 ### [Controls](https://github.com/Vequi/BubbleBobble/wiki/3.-Design#controls)
 
 ***
