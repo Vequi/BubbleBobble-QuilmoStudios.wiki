@@ -7,9 +7,9 @@ _Quilmo Studios logo_
 
 ## Quilmo Studios - Group Members & Photo
 
-**Marc Amo Mateu** - [Link to GitHub](https://github.com/mxarc)
+**Marc Amo Mateu** - Art & QA - [Link to GitHub](https://github.com/mxarc)
 
-**Óscar Vega Quilcat** - [Link to GitHub](https://github.com/Vequi)
+**Óscar Vega Quilcat** - Code, Design & Management - [Link to GitHub](https://github.com/Vequi)
 
 <img src="https://github.com/Vequi/BubbleBobble/assets/120988212/587390f6-170d-4284-a2b8-9b8c7921d32e" width ="470" height="350" />
 
