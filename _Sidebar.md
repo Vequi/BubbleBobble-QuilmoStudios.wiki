@@ -41,7 +41,7 @@
 ### [Sprites](https://github.com/Vequi/BubbleBobble/wiki/4.-Art#sprites)
 ### [Level Art](https://github.com/Vequi/BubbleBobble/wiki/4.-Art#level-art)
 * #### [Level 1](https://github.com/Vequi/BubbleBobble/wiki/4.-Art#level-1)
-* #### [Level 2](https://github.com/Vequi/BubbleBobble/wiki/4.-Art#level-2)
+* #### [Level 6](https://github.com/Vequi/BubbleBobble/wiki/4.-Art#level-6)
 * #### [Level 34](https://github.com/Vequi/BubbleBobble/wiki/4.-Art#level-34)
 * #### [Level 46](https://github.com/Vequi/BubbleBobble/wiki/4.-Art#level-46)
 * #### [Level 100](https://github.com/Vequi/BubbleBobble/wiki/4.-Art#level-100)
